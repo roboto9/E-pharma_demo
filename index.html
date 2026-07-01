@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-PHARMA · Gabon · Démo</title>
+  <!-- Font & Icons (CDN) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <div class="container nav-container">
+      <span class="logo"><i class="fas fa-capsules"></i> E-PHARMA</span>
+      <div class="nav-links" id="navLinks">
+        <a href="#problematique">Contexte</a>
+        <a href="#solution">Solution</a>
+        <a href="#demo">Démo</a>
+        <a href="#pharmacien">Pharmacien</a>
+        <a href="#admin">Admin</a>
+        <a href="#roadmap">Feuille de route</a>
+        <a href="#cta">Contact</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge"><i class="fas fa-shield-alt"></i> Souveraineté sanitaire</span>
+        <h1>E-PHARMA</h1>
+        <p class="hero-slogan">Pour un Gabon en meilleure santé</p>
+        <p class="hero-description">Accès sécurisé aux médicaments, partout, pour tous.</p>
+        <div class="stats-hero">
+          <div class="stat-item">30+ <span>pharmacies partenaires</span></div>
+          <div class="stat-item">2000+ <span>utilisateurs</span></div>
+          <div class="stat-item">18 <span>mois de déploiement</span></div>
+        </div>
+        <div class="hero-actions">
+          <a href="#demo" class="btn btn-primary"><i class="fas fa-play"></i> Voir la démo</a>
+          <a href="#cta" class="btn btn-outline">Découvrir la plateforme</a>
+        </div>
+        <div class="fictif-badge" style="margin-top:12px;"><i class="fas fa-lock"></i> Données fictives · présentation</div>
+      </div>
+      <div class="hero-mockup">
+        <div class="phone-mock">
+          <div class="phone-screen">
+            <div class="mock-app-header">
+              <span>E-PHARMA</span> 
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="mock-search">
+              <i class="fas fa-search"></i> Pharmacie la plus proche
+            </div>
+            <div class="mock-pharmacy">
+              <strong>Pharmacie Mbolo</strong> · 1.2 km 
+              <span class="dispo-badge">dispo</span>
+            </div>
+            <div class="mock-pharmacy">
+              <strong>Pharmacie Nkembo</strong> · 2.5 km 
+              <span class="dispo-badge">dispo</span>
+            </div>
+            <div class="mock-pharmacy">
+              <strong>Pharmacie Libreville</strong> · 4.0 km
+            </div>
+            <div class="mock-footer">
+              <i class="fas fa-map-pin"></i> 4 pharmacies à proximité
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLÉMATIQUE -->
+  <section id="problematique">
+    <div class="container">
+      <span class="badge"><i class="fas fa-exclamation-triangle"></i> Contexte</span>
+      <h2 class="section-title">Des défis d'accès aux soins</h2>
+      <p class="section-sub">Files d'attente, zones éloignées, personnes âgées ou à mobilité réduite : l'accès aux médicaments reste inégal au Gabon.</p>
+      <div class="icon-grid">
+        <div class="icon-card">
+          <i class="fas fa-walking"></i>
+          <strong>Longues files</strong>
+          <span>Désertion des soins</span>
+        </div>
+        <div class="icon-card">
+          <i class="fas fa-wheelchair"></i>
+          <strong>Mobilité réduite</strong>
+          <span>Personnes vulnérables</span>
+        </div>
+        <div class="icon-card">
+          <i class="fas fa-map-marked-alt"></i>
+          <strong>Zones éloignées</strong>
+          <span>Déserts pharmaceutiques</span>
+        </div>
+        <div class="icon-card">
+          <i class="fas fa-clock"></i>
+          <strong>Urgences</strong>
+          <span>Délais critiques</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section id="solution">
+    <div class="container">
+      <span class="badge"><i class="fas fa-lightbulb"></i> Innovation</span>
+      <h2 class="section-title">La solution E-PHARMA</h2>
+      <p class="section-sub">Une plateforme numérique nationale pour un accès fluide, sécurisé et inclusif aux médicaments.</p>
+      <div class="features-grid">
+        <div class="feature-item">
+          <i class="fas fa-user-lock"></i>
+          <h4>Compte sécurisé 2FA</h4>
+          <p>Authentification à double facteur pour protéger vos données.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-prescription-bottle"></i>
+          <h4>Ordonnance vérifiée</h4>
+          <p>Téléversement et validation en ligne par nos pharmaciens.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-store"></i>
+          <h4>Pharmacies agréées</h4>
+          <p>Réseau national de 30+ pharmacies partenaires.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-mobile-alt"></i>
+          <h4>Paiement mobile</h4>
+          <p>Airtel Money, Moov Money, carte bancaire.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-truck"></i>
+          <h4>Livraison flexible</h4>
+          <p>À domicile ou en point relais.</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-phone-alt"></i>
+          <h4>Support client</h4>
+          <p>Assistance en ligne et téléphonique.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DÉMO INTERACTIVE -->
+  <section id="demo">
+    <div class="container">
+      <span class="badge"><i class="fas fa-mobile-alt"></i> Expérience utilisateur</span>
+      <h2 class="section-title">Simulation de la plateforme</h2>
+      <p class="section-sub">Parcourez les principales fonctionnalités de l'application.</p>
+      
+      <div class="demo-container">
+        <div class="demo-phone">
+          <div class="phone-mock">
+            <div class="phone-screen" id="demoPhoneScreen">
+              <div id="demoContent">
+                <!-- Contenu dynamique via JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="demo-controls">
+          <div class="tab-bar">
+            <button class="tab-btn active" data-step="0">Accueil</button>
+            <button class="tab-btn" data-step="1">Connexion</button>
+            <button class="tab-btn" data-step="2">Ordonnance</button>
+            <button class="tab-btn" data-step="3">Catalogue</button>
+            <button class="tab-btn" data-step="4">Paiement</button>
+            <button class="tab-btn" data-step="5">Suivi</button>
+          </div>
+          <div class="demo-screen">
+            <h4 id="demoStepTitle">Page d'accueil</h4>
+            <p id="demoStepDesc">Recherchez une pharmacie à proximité et consultez les disponibilités en temps réel.</p>
+            <div class="fictif-badge" style="margin-top:12px;">Simulation interactive</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPACE PHARMACIEN -->
+  <section id="pharmacien">
+    <div class="container">
+      <span class="badge"><i class="fas fa-user-md"></i> Espace Pharmacien</span>
+      <h2 class="section-title">Tableau de bord professionnel</h2>
+      <p class="section-sub">Gestion des commandes, stock et alertes en temps réel.</p>
+      
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="number">24</span>
+          <span>Commandes en attente</span>
+        </div>
+        <div class="kpi-card">
+          <span class="number">12</span>
+          <span>Commandes aujourd'hui</span>
+        </div>
+        <div class="kpi-card">
+          <span class="number">3</span>
+          <span>Alertes de rupture</span>
+        </div>
+        <div class="kpi-card">
+          <span class="number">98%</span>
+          <span>Taux de satisfaction</span>
+        </div>
+      </div>
+      
+      <div class="chart-placeholder">
+        <h4>Commandes hebdomadaires</h4>
+        <div class="bar-chart">
+          <div class="bar" style="--h: 7;"></div>
+          <div class="bar" style="--h: 4;"></div>
+          <div class="bar" style="--h: 6;"></div>
+          <div class="bar" style="--h: 8;"></div>
+          <div class="bar" style="--h: 5;"></div>
+          <div class="bar" style="--h: 9;"></div>
+          <div class="bar" style="--h: 3;"></div>
+        </div>
+        <div class="chart-labels">
+          <span>Lun</span><span>Mar</span><span>Mer</span>
+          <span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span>
+        </div>
+        <div class="fictif-badge" style="margin-top:12px;">Données de simulation</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPACE ADMIN -->
+  <section id="admin">
+    <div class="container">
+      <span class="badge"><i class="fas fa-chart-line"></i> Administration</span>
+      <h2 class="section-title">Supervision nationale</h2>
+      <p class="section-sub">KPIs et suivi de la couverture pharmaceutique sur le territoire.</p>
+      
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="number">1,847</span>
+          <span>Commandes totales</span>
+        </div>
+        <div class="kpi-card">
+          <span class="number">32</span>
+          <span>Pharmacies actives</span>
+        </div>
+        <div class="kpi-card">
+          <span class="number">9</span>
+          <span>Villes couvertes</span>
+        </div>
+        <div class="kpi-card">
+          <span class="number">94%</span>
+          <span>Disponibilité médicaments</span>
+        </div>
+      </div>
+      
+      <div class="map-gabon">
+        <i class="fas fa-map"></i> Carte du Gabon · 32 pharmacies partenaires
+        <div style="margin-top: 12px;">
+          <span class="dot-map"></span> Libreville (12)
+          <span class="dot-map"></span> Port-Gentil (6)
+          <span class="dot-map"></span> Franceville (4)
+          <span class="dot-map"></span> Oyem (3)
+          <span class="dot-map"></span> Autres (7)
+        </div>
+        <div class="fictif-badge" style="margin-top: 12px;">Carte illustrative</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SÉCURITÉ -->
+  <section id="securite" style="background: white;">
+    <div class="container">
+      <span class="badge"><i class="fas fa-shield-alt"></i> Sécurité & Conformité</span>
+      <h2 class="section-title">Une plateforme sécurisée</h2>
+      <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(180px,1fr));">
+        <div class="feature-item">
+          <i class="fas fa-lock"></i>
+          <h4>Chiffrement</h4>
+          <p>Données protégées de bout en bout</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-user-shield"></i>
+          <h4>2FA</h4>
+          <p>Authentification renforcée</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-file-signature"></i>
+          <h4>Loi n°001/2023</h4>
+          <p>Protection des données personnelles</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-certificate"></i>
+          <h4>Ordre des Pharmaciens</h4>
+          <p>Conformité professionnelle</p>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-flag"></i>
+          <h4>Gabon Digital</h4>
+          <p>Aligné avec la stratégie nationale</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOUVERNANCE -->
+  <section id="gouvernance">
+    <div class="container">
+      <span class="badge"><i class="fas fa-handshake"></i> Gouvernance</span>
+      <h2 class="section-title">Partenaires & Acteurs</h2>
+      <div class="partners-grid">
+        <div class="partner-card">
+          <i class="fas fa-university"></i>
+          <h4>Ministère de l'Économie Numérique</h4>
+        </div>
+        <div class="partner-card">
+          <i class="fas fa-heartbeat"></i>
+          <h4>Ministère de la Santé</h4>
+        </div>
+        <div class="partner-card">
+          <i class="fas fa-hospital"></i>
+          <h4>Hôpitaux publics</h4>
+        </div>
+        <div class="partner-card">
+          <i class="fas fa-store-alt"></i>
+          <h4>Pharmacies agréées</h4>
+        </div>
+        <div class="partner-card">
+          <i class="fas fa-users"></i>
+          <h4>Citoyens gabonais</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEUILLE DE ROUTE -->
+  <section id="roadmap">
+    <div class="container">
+      <span class="badge"><i class="fas fa-road"></i> Plan de déploiement</span>
+      <h2 class="section-title">18 mois d'innovation</h2>
+      <div class="timeline">
+        <div class="phase">
+          <strong>Phase 1</strong>
+          <span>Conception</span>
+          <span class="phase-detail">2 mois</span>
+        </div>
+        <div class="phase">
+          <strong>Phase 2</strong>
+          <span>Développement</span>
+          <span class="phase-detail">4 mois</span>
+        </div>
+        <div class="phase">
+          <strong>Phase 3</strong>
+          <span>Intégration</span>
+          <span class="phase-detail">3 mois</span>
+        </div>
+        <div class="phase">
+          <strong>Phase 4</strong>
+          <span>Tests & Sécurité</span>
+          <span class="phase-detail">3 mois</span>
+        </div>
+        <div class="phase">
+          <strong>Phase 5</strong>
+          <span>Pilote</span>
+          <span class="phase-detail">3 mois</span>
+        </div>
+        <div class="phase">
+          <strong>Phase 6</strong>
+          <span>Déploiement</span>
+          <span class="phase-detail">3 mois</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section id="impact" style="background: white;">
+    <div class="container">
+      <span class="badge"><i class="fas fa-chart-bar"></i> Impact attendu</span>
+      <h2 class="section-title">Transformer la santé au Gabon</h2>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <h4><i class="fas fa-clock"></i> Court & moyen terme</h4>
+          <ul>
+            <li>Réduction des files d'attente</li>
+            <li>Accès élargi pour les zones rurales</li>
+            <li>Dématérialisation des ordonnances</li>
+            <li>Suivi des médicaments en temps réel</li>
+          </ul>
+        </div>
+        <div class="impact-card">
+          <h4><i class="fas fa-rocket"></i> Long terme</h4>
+          <ul>
+            <li>Santé numérique inclusive</li>
+            <li>Réduction des ruptures de stock</li>
+            <li>Économie pharmaceutique durable</li>
+            <li>Modèle pour l'Afrique centrale</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTEUR DU PROJET -->
+  <section id="porteur">
+    <div class="container">
+      <span class="badge"><i class="fas fa-user-tie"></i> Porteur du projet</span>
+      <div class="porteur-card">
+        <h3>Mayi Paska Alexandre Poyel</h3>
+        <p>Entrepreneur numérique · Visionnaire de la santé digitale</p>
+        <div class="porteur-contact">
+          <a href="tel:+241074004694"><i class="fas fa-phone"></i> +241 074 00 46 94</a>
+          <a href="mailto:alexandrepoyelmayipaska@gmail.com"><i class="fas fa-envelope"></i> alexandrepoyelmayipaska@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Soutenez le projet E-PHARMA</h2>
+        <p>Un investissement pour la santé numérique du Gabon. Téléchargez notre dossier de financement.</p>
+        <div class="cta-actions">
+          <a href="" class="btn btn-jaune" id="downloadBtn"><i class="fas fa-file-pdf"></i> Télécharger le dossier</a>
+          <a href="mailto:alexandrepoyelmayipaska@gmail.com" class="btn btn-outline-light">Nous contacter</a>
+        </div>
+        <div class="cta-infos">
+          <span><i class="fas fa-coins"></i> Budget : 197 000 000 FCFA</span>
+          <span><i class="fas fa-calendar-alt"></i> 18 mois</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo"><i class="fas fa-capsules"></i> E-PHARMA</span>
+          <p>Pour un Gabon en meilleure santé</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Accueil</a>
+          <a href="#solution">Solution</a>
+          <a href="#demo">Démo</a>
+          <a href="#cta">Contact</a>
+        </div>
+        <div class="footer-copy">
+          <p>© 2026 E-PHARMA · Tous droits réservés</p>
+          <p class="fictif-badge" style="background:rgba(255,255,255,0.1);color:#b0c9c2;">Site de démonstration</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
